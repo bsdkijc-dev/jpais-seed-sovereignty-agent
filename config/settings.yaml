@@ -1,0 +1,8 @@
+agent_id: CARYE-SS-SJ-LSSCRV-CSEEA
+version: "1.0.0"
+seed: 20261218
+pilot_mode: synthetic_only
+dataset_count: 29
+total_target_records: 6512
+zero_cost_only: true
+external_actions_locked: true

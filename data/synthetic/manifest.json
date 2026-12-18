@@ -1,0 +1,153 @@
+{
+  "agent": "CARYE-SS-SJ-LSSCRV-CSEEA v1.0",
+  "seed": 20261218,
+  "dataset_count": 29,
+  "total_rows": 6512,
+  "datasets": [
+    {
+      "dataset": "rural_communities",
+      "rows": 12,
+      "sha256": "55557fe52ed815f425778982e4c610124280ad3583485663ffa971b4c19c1ebe"
+    },
+    {
+      "dataset": "aggregate_producer_segments",
+      "rows": 600,
+      "sha256": "0e7e9a0ef60ea4afc5f3d9df281347e5ac8290499541615b4639835126e73d43"
+    },
+    {
+      "dataset": "aggregate_youth_segments",
+      "rows": 600,
+      "sha256": "dbfa1f8a5b7e079409a45cd577804495881c7b7e75b72c1515e3c3b9bdba8d1a"
+    },
+    {
+      "dataset": "crop_categories",
+      "rows": 15,
+      "sha256": "df34da195182b0e92f8cc1f55e42b93fe45d6dd93c5d60c1b302795c086e2ea2"
+    },
+    {
+      "dataset": "variety_profiles",
+      "rows": 135,
+      "sha256": "9de55092426a1a82daac451cc34dfc65a992a589755b9d921f65b26b83e7763e"
+    },
+    {
+      "dataset": "seed_availability_scenarios",
+      "rows": 250,
+      "sha256": "e133217de64b66a0a3ffee817bbb1e0427280276d80cfdb3bbd23de6e9516196"
+    },
+    {
+      "dataset": "local_seed_system_profiles",
+      "rows": 250,
+      "sha256": "4eb027fe4005e802d0e212497f18ce5b972e5de61b0f3f959f001560b1a08237"
+    },
+    {
+      "dataset": "variety_adaptation_scenarios",
+      "rows": 200,
+      "sha256": "7895bb2adc0126e62f9d1f9ba965d775e09d8f7ebed6a0de2605bdb778818bb5"
+    },
+    {
+      "dataset": "climate_resilient_matching_scenarios",
+      "rows": 200,
+      "sha256": "187cddae4f4b9e173ab95f3fff0f0047f48fe66635e08be379b498eaa4683f5a"
+    },
+    {
+      "dataset": "community_seed_bank_profiles",
+      "rows": 150,
+      "sha256": "ac40f168cf57363bda69ae19747a12d564cdd2d752193724e3fc233fee627fea"
+    },
+    {
+      "dataset": "seed_multiplication_scenarios",
+      "rows": 250,
+      "sha256": "a0d0cd4ce175124d409c5c7521b09f1002929ac2940ce59f131470b14854c3e1"
+    },
+    {
+      "dataset": "seed_quality_scenarios",
+      "rows": 250,
+      "sha256": "167b046eeb534d040f0fc7cebc34905fe2d0dee38dfedfe0e75d51407a61637e"
+    },
+    {
+      "dataset": "germination_testing_scenarios",
+      "rows": 200,
+      "sha256": "e18ea0eb0f0e2e01a200088c30dcca9c6476a0b83cb787023c15f336490b44d4"
+    },
+    {
+      "dataset": "seed_processing_scenarios",
+      "rows": 200,
+      "sha256": "6376d2cf85f2f61e7ff9b0e06cd9b7abcd281a28c34ea4458df47f9cdfd15561"
+    },
+    {
+      "dataset": "seed_storage_inventory_scenarios",
+      "rows": 200,
+      "sha256": "6ad9e2a19c6383782809e52607ed27cadc5ee9c6e4ae56bdfd371c0b968c0d86"
+    },
+    {
+      "dataset": "seed_affordability_scenarios",
+      "rows": 200,
+      "sha256": "27711db9eda5afd0ac5e0d60f4da85dcec22a0bd76fbd5b0e545c1e4d20abb33"
+    },
+    {
+      "dataset": "seed_distribution_scenarios",
+      "rows": 200,
+      "sha256": "68e1a1bf04b37d65e4de4d1bad40376dd360c1b3b14a98bc21bd13cdc391e7dc"
+    },
+    {
+      "dataset": "seed_health_biosecurity_scenarios",
+      "rows": 200,
+      "sha256": "641dc6eb2a9c72cfdc099061c070e122203caa014d53a681ac8a99e34eae2195"
+    },
+    {
+      "dataset": "seed_enterprise_scenarios",
+      "rows": 200,
+      "sha256": "d7446567be010775f2c8399b342b293300231b353eb919d4a684dee05a1dd41a"
+    },
+    {
+      "dataset": "youth_seed_employment_profiles",
+      "rows": 400,
+      "sha256": "294f710776c1a14e7f05f26b7ba6828c60c19c6cc79075ec85659abd5a05e24e"
+    },
+    {
+      "dataset": "seed_literacy_scenarios",
+      "rows": 200,
+      "sha256": "9c918e50e3cb4808be3548f3d2d127ce1ff7899ea13fe00077dce1aa0259f36f"
+    },
+    {
+      "dataset": "biodiversity_genetic_resource_scenarios",
+      "rows": 150,
+      "sha256": "120696c3e821eaeef210fc30fcd0a1ae8c7a98a62a089a4f1c93cba99b410cfb"
+    },
+    {
+      "dataset": "emergency_seed_resilience_scenarios",
+      "rows": 150,
+      "sha256": "d0067946167ae1a56dfe938bb682665782f367517b4f0e17c7cd38b31e59114f"
+    },
+    {
+      "dataset": "seed_policy_procurement_scenarios",
+      "rows": 200,
+      "sha256": "a687c665bc67f5c6ae403bf608d7569adc7b85bd11efb7f33d24f25773a3c8fc"
+    },
+    {
+      "dataset": "regulatory_instruments",
+      "rows": 150,
+      "sha256": "1ac4e2a9ba7805047f05f4b0009904203dafd397be405f34393fefaa2df3dd59"
+    },
+    {
+      "dataset": "regulatory_provisions",
+      "rows": 300,
+      "sha256": "08d0ab673955e422c8390f0a82e9343c9693679b5b700d46731db69b500abd0f"
+    },
+    {
+      "dataset": "evidence_records",
+      "rows": 300,
+      "sha256": "dc49d0ed02caad0d979365e91851aa3bac3ecabe98da709da52f977ef9bf4d3a"
+    },
+    {
+      "dataset": "policy_interventions",
+      "rows": 200,
+      "sha256": "7664f2fb275cc23e44db45f75833950f48ac3d99a133794a0ce9ebd94c76f742"
+    },
+    {
+      "dataset": "evaluation_indicators",
+      "rows": 150,
+      "sha256": "bb1b023ac6f4e0117669abec61a97c4a0f84f39a0ca705b58a1c93b6e6906ea6"
+    }
+  ]
+}

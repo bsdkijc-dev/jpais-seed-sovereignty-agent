@@ -1,0 +1,74 @@
+[
+  {
+    "instrument_id": "REG-VER-001",
+    "regulation_number": "UU Nomor 22 Tahun 2019",
+    "title": "Sistem Budi Daya Pertanian Berkelanjutan",
+    "issuing_authority": "Presiden RI & DPR RI",
+    "enacted_date": "2019-10-18",
+    "legal_status": "in_force_amended_by_uu_6_2023",
+    "relevance": "Core statutory framework for sustainable agricultural cultivation, seeds/seedlings, farmer freedom of crop choice, conservation, and seed circulation.",
+    "official_source_url": "https://peraturan.bpk.go.id/Details/123688/uu-no-22-tahun-2019",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_law"
+  },
+  {
+    "instrument_id": "REG-VER-002",
+    "regulation_number": "UU Nomor 29 Tahun 2000",
+    "title": "Perlindungan Varietas Tanaman",
+    "issuing_authority": "Presiden RI & DPR RI",
+    "enacted_date": "2000-12-20",
+    "legal_status": "in_force_amended_by_uu_6_2023",
+    "relevance": "Plant Variety Protection (PVT) rights, protected bred varieties, compulsory licensing, and local variety stewardship framework.",
+    "official_source_url": "https://peraturan.bpk.go.id/Details/45000/uu-no-29-tahun-2000",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_law"
+  },
+  {
+    "instrument_id": "REG-VER-003",
+    "regulation_number": "UU Nomor 21 Tahun 2019",
+    "title": "Karantina Hewan, Ikan, dan Tumbuhan",
+    "issuing_authority": "Presiden RI & DPR RI",
+    "enacted_date": "2019-10-18",
+    "legal_status": "in_force",
+    "relevance": "Phytosanitary quarantine controls, OPTK prevention, biosecurity, invasive alien species, and cross-area movement of plant genetic resources (SDG) and seeds.",
+    "official_source_url": "https://peraturan.bpk.go.id/Details/123687/uu-no-21-tahun-2019",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_law"
+  },
+  {
+    "instrument_id": "REG-VER-004",
+    "regulation_number": "Permentan Nomor 04 Tahun 2026",
+    "title": "Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura",
+    "issuing_authority": "Kementerian Pertanian RI",
+    "enacted_date": "2026-02-26",
+    "legal_status": "in_force_revoked_permentan_23_2021",
+    "relevance": "Horticultural seed production, certification, genetic/physical/physiological quality standards, and distribution supervision (BN 2026 No. 140).",
+    "official_source_url": "https://jdih.pertanian.go.id/peraturan/permentan-04-2026",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_regulation"
+  },
+  {
+    "instrument_id": "REG-VER-005",
+    "regulation_number": "Permentan Nomor 14 Tahun 2026",
+    "title": "Pemasukan dan Pengeluaran Benih Hortikultura",
+    "issuing_authority": "Kementerian Pertanian RI",
+    "enacted_date": "2026-07-29",
+    "legal_status": "in_force",
+    "relevance": "Import and export controls for horticultural seeds linked to plant quarantine (BN 2026 No. 536).",
+    "official_source_url": "https://jdih.pertanian.go.id/peraturan/permentan-14-2026",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_regulation"
+  },
+  {
+    "instrument_id": "REG-VER-006",
+    "regulation_number": "PP Nomor 26 Tahun 2021",
+    "title": "Penyelenggaraan Bidang Pertanian",
+    "issuing_authority": "Presiden RI",
+    "enacted_date": "2021-02-02",
+    "legal_status": "in_force_referenced_by_permentan_04_2026",
+    "relevance": "Implementing regulation for agricultural sector operations, referenced by Permentan 04/2026.",
+    "official_source_url": "https://jdih.pertanian.go.id/peraturan/permentan-04-2026",
+    "verification_date": "2026-12-18",
+    "evidence_level": "verified_official_reference"
+  }
+]

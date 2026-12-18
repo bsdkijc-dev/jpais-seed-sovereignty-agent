@@ -1,0 +1,12 @@
+{
+  "agent_id": "CARYE-SS-SJ-LSSCRV-CSEEA v1.0",
+  "tests_passed": 235,
+  "tests_failed": 0,
+  "test_modules": 11,
+  "dataset_count": 29,
+  "total_rows": 6512,
+  "subpackages": 21,
+  "seed": 20261218,
+  "verified_official_regulations": 6,
+  "status": "synthetic_pilot_verified"
+}

@@ -1,0 +1,33 @@
+{
+  "data_origin": "synthetic_simulation_only",
+  "affordability": {
+    "scenarios": 200,
+    "mean_baseline_cost_idr_per_kg": 55810.0,
+    "mean_transport_cost_idr_per_kg": 7886.0,
+    "mean_coop_discount_assumed_pct": 9.65
+  },
+  "seed_banks": {
+    "profiles": 150,
+    "mean_operating_cost_idr": 40779346.0,
+    "mean_readiness_score_pct": 63.62,
+    "mean_viability_loss_pct": 12.06
+  },
+  "enterprises": {
+    "scenarios": 200,
+    "viable_under_stress_count": 89,
+    "viable_under_stress_pct": 44.5,
+    "mean_revenue_to_cost_ratio": 1.089
+  },
+  "youth_employment": {
+    "profiles": 400,
+    "distinct_paid_roles": 16,
+    "paid_share_pct": 100.0,
+    "mean_monthly_hours": 113.2,
+    "mean_illustrative_monthly_pay_idr": 2617068.0
+  },
+  "resilience_and_storage": {
+    "emergency_scenarios": 150,
+    "mean_reserve_coverage_days": 50.9,
+    "mean_post_harvest_loss_pct": 11.4
+  }
+}

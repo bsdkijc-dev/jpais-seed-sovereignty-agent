@@ -1,0 +1,5 @@
+gate_id,scope,status,approver,date
+GATE-01,Phase 1 Read-Only Audit,approved,user,2026-12-18
+GATE-02,Phase 2+ Synthetic Pilot Scaffolding & QA,approved,user,2026-12-18
+GATE-03,Real-World Fieldwork / FPIC / Community Outreach,LOCKED,pending_human_approval,
+GATE-04,Public Dataset Flip / External Publication,LOCKED,pending_human_approval,

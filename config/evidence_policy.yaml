@@ -1,0 +1,11 @@
+tiers:
+  - verified_official_law
+  - verified_official_regulation
+  - peer_reviewed_science
+  - officially_documented_variety
+  - aggregate_observation
+  - community_reported_with_fpic
+  - synthetic_simulation
+block_fabricated_lab_results: true
+block_false_certification_claims: true
+block_universal_seed_prescriptions: true

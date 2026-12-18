@@ -1,0 +1,5 @@
+pii_allowed: false
+restricted_genetic_coordinates_allowed: false
+fpic_required_for_traditional_knowledge: true
+separation_enforced: [verified_official, synthetic_pilot, synthetic_placeholder]
+kaggle_visibility: private

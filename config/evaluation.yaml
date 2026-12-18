@@ -1,0 +1,4 @@
+min_qa_tests: 220
+qa_domains_required: 37
+stress_test_revenue_cost_threshold: 1.10
+require_paid_youth_work: true

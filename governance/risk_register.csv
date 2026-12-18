@@ -1,0 +1,5 @@
+risk_id,category,severity,mitigation,status
+RSK-01,False certification claim,critical,Hard schema & pytest blocks enforcing official_certification_claimed=False,mitigated
+RSK-02,Unauthorized TK/FPIC exposure,critical,No real TK or coordinates stored; fpic_status required,mitigated
+RSK-03,Unpaid youth labour risk,high,Youth employment validator rejects unpaid volunteer substitutes,mitigated
+RSK-04,Legal boundary ambiguity,high,Statutory review flag on all non-commercial vs commercial rows,mitigated

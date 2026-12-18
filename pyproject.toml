@@ -1,0 +1,9 @@
+[project]
+name = "carye-seed-sovereignty"
+version = "1.0.0"
+description = "JPAIS Micro-Agent 64 Seed Sovereignty & Seed Justice Synthetic Pilot"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
